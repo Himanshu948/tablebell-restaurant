@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tablebell · Restaurant Demo</title><meta name="description" content="A restaurant ordering demo with menu, kitchen tickets and owner dashboard."><link rel="stylesheet" href="style.css">
+<body><header><div class="bar"><a href="?" class="brand"><b>tb.</b> Tablebell</a><span class="chip">PORTFOLIO DEMO</span></div></header>
+<main><section class="intro"><div><p class="eyebrow">THE SAFFRON ROOM · INDORE</p><h1 id="title">Order at your table.</h1><p id="subtitle">Browse the menu and send your order straight to the demo kitchen.</p></div><div class="tablepick"><label for="table">YOUR TABLE</label><select id="table"><option>01</option><option>02</option><option>03</option><option selected>04</option><option>05</option><option>06</option></select></div></section>
+<nav aria-label="Demo views" id="nav"><button data-view="menu">Guest menu</button><button data-view="kitchen">Kitchen</button><button data-view="owner">Owner</button></nav>
+<div id="feedback" role="status" aria-live="polite"></div><div id="screen"></div>
+<footer><strong>Tablebell</strong> · Sample orders are saved in this browser only. No real staff alerts, messages or charges.</footer></main>
+<dialog id="bill"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="billbody"></div></dialog>
+<script src="app.js"></script></body></html>
